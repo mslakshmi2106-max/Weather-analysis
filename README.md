@@ -12,4 +12,19 @@ Analyze rainfall and humidity
 Understand relationships between variables
 Identify seasonal patterns
 
+Tools Used
+
+Python, Pandas, Matplotlib, Google Colab
+
+Methodology
+
+1. Load dataset
+2. Clean data
+3. Analyze data
+4. Visualize results using graphs
+ 
+Conclusion
+
+This project helps in understanding weather trends and seasonal patterns using data analysis techniques.
+
 
